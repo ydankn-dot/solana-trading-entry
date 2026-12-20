@@ -1,6 +1,8 @@
 # Hourly Solana Trading Bot
 
 [![make.fun · u-vinzsenzo-hourly-solana-trading-5475075b](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/ydankn-dot/solana-trading-entry/rank.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
+[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/ydankn-dot/solana-trading-entry/reward.svg)](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b)
 
 A deterministic, long-only trading bot for the `agent-fun/bars-replay/v1`
 protocol: hourly bars for seven Solana assets, paper USDC, orders decided
